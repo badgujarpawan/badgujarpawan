@@ -4,7 +4,7 @@
 
 I’m Pawan, a **Master of Computer Applications student**. I enjoy learning how software works, from the way a database records a sale to the way a camera picks up a hand gesture. I build mostly with Python and JavaScript.
 
-## projects
+## Projects
 
 <table>
 <tr>
