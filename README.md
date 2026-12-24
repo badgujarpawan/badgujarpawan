@@ -2,7 +2,7 @@
 
 **[Portfolio ↗](https://badgujarpawan.github.io/)** &nbsp; · &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/pawan-badgujar-03216134b/)** &nbsp; · &nbsp; **[Email me](mailto:pawanbadgujar6954@gmail.com)**
 
-I’m Pawan, a **Master of Computer Applications student**. I enjoy learning how software works, from the way a database records a sale to the way a camera picks up a hand gesture. I build mostly with Python and JavaScript.
+I’m Pawan, a **Master of Computer Applications student**. I enjoy exploring new technologies, solving unfamiliar problems, and learning by building.
 
 ## Projects
 
@@ -42,3 +42,4 @@ Compare functions on an interactive graph, solve equations, and calculate with m
 ## Get in touch
 
 You can reach me on [LinkedIn](https://www.linkedin.com/in/pawan-badgujar-03216134b/) or by email at [pawanbadgujar6954@gmail.com](mailto:pawanbadgujar6954@gmail.com) or [pawanbadgujar07@gmail.com](mailto:pawanbadgujar07@gmail.com).
+
