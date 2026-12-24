@@ -1,6 +1,6 @@
 [![Pawan Badgujar — MCA student and developer](assets/pawan.png)](https://badgujarpawan.github.io/)
 
-**[Portfolio ↗](https://badgujarpawan.github.io/)** &nbsp; · &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/pawan-badgujar-03216134b/)** &nbsp; · &nbsp; **[Email me](mailto:pawanbadgujar6954@gmail.com)**
+**[Portfolio ↗]((https://badgujarpawan.github.io/))** &nbsp; · &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/pawan-badgujar-03216134b/)** &nbsp; · &nbsp; **[Email me](mailto:pawanbadgujar6954@gmail.com)**
 
 I’m Pawan, a **Master of Computer Applications student**. I enjoy exploring new technologies, solving unfamiliar problems, and learning by building.
 
