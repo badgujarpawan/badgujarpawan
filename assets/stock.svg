@@ -1,0 +1,21 @@
+<svg viewBox="0 0 825 500" xmlns="http://www.w3.org/2000/svg" font-family="Arial,sans-serif" fill="#202022">
+ <defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e4e2ff"/><stop offset="1" stop-color="#a49bf6"/></linearGradient>
+ <linearGradient id="area" x2="0" y2="1"><stop stop-color="#9683ff" stop-opacity=".5"/><stop offset="1" stop-color="#988afa" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 44V0H44" stroke="white" stroke-width="1.5" fill="none"/></pattern>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="18" stdDeviation="21" flood-color="#1c102d" flood-opacity=".17"/></filter>
+ </defs>
+ <rect x="0" y="0" width="825" height="500" fill="url(#bg)" rx="0"/>
+ <path d="M0 0h825v500H0z" fill="url(#grid)" opacity=".29"/>
+ <g transform="rotate(-6 412 250)">
+<g filter="url(#shadow)"><rect x="128" y="76" width="569" height="346" fill="white" rx="28"/></g>
+<text x="166" y="130" font-size="24" font-weight="bold">Demand forecast</text>
+<path d="M165 178H660" stroke="#dfdfec" stroke-dasharray="5 5"/><path d="M165 222H660" stroke="#dfdfec" stroke-dasharray="5 5"/><path d="M165 266H660" stroke="#dfdfec" stroke-dasharray="5 5"/><path d="M165 310H660" stroke="#dfdfec" stroke-dasharray="5 5"/><path d="M165 354H660" stroke="#dfdfec" stroke-dasharray="5 5"/>
+<path d="M167 320 196 300 227 307 255 255 294 278 326 245 359 248 389 212 424 230 455 192 488 195 513 167V354H167Z" fill="url(#area)"/>
+<path d="M167 320 196 300 227 307 255 255 294 278 326 245 359 248 389 212 424 230 455 192 488 195 513 167" fill="none" stroke="#6451e5" stroke-width="6" stroke-linejoin="round"/>
+<path d="M513 167 548 194 580 182 606 146 630 163 659 135" fill="none" stroke="#7465f4" stroke-width="5" stroke-dasharray="9 7"/>
+<circle cx="513" cy="167" r="9" fill="#6451e5" stroke="white" stroke-width="4"/>
+<g fill="#696682" font-size="15"><text x="165" y="386">Wk 01</text><text x="257" y="386">Wk 02</text><text x="349" y="386">Wk 03</text><text x="441" y="386">Wk 04</text><text x="533" y="386">Wk 05</text><text x="625" y="386">Wk 06</text></g></g>
+<g transform="rotate(6 630 345)"><g filter="url(#shadow)"><rect x="522" y="283" width="230" height="112" fill="#26233d" rx="20"/></g>
+<path d="M550 326l21-13 21 13v24l-21 13-21-13zM550 326l21 13 21-13m-21 13v24m-10-43 21 13" stroke="#c4baff" stroke-width="3" fill="none"/>
+<text x="613" y="333" fill="#c4baff" font-size="16">Stock level</text><text x="613" y="362" fill="white" font-size="22" font-weight="bold">Low stock</text></g></svg>
